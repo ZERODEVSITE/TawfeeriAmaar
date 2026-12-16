@@ -16,7 +16,6 @@ class AccountScreen extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final l10n = AppL10n.of(context);
-    final isAr = Localizations.localeOf(context).languageCode == 'ar';
     final tiles = [
       (icon: Icons.group_outlined, title: l10n.householdTitle, route: '/household'),
       (icon: Icons.account_balance_wallet_outlined, title: l10n.budgetTitle, route: '/budget'),
